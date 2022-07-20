@@ -1,1 +1,8 @@
 Welcome to the simple_stepper_motor_analyzer wiki!
+
+## 本家との違い
+- 電流センサーを変更（ACS70331EOLCTR-2P5B3 -> CC6920BSO-5A）
+  - 理由：入手性、測定レンジ、コスト
+- コネクタ変更
+  - CNCxPRO v5のコネクタと共通化
+- 基板サイズ、部品レイアウト調整
