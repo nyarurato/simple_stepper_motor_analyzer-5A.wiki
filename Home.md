@@ -1,4 +1,6 @@
-Welcome to the simple_stepper_motor_analyzer wiki!
+# ステッピングモーターアナライザー Simple Stepper Motor Analyzer
+
+![analyzer](https://user-images.githubusercontent.com/8384007/179680932-dae3d1af-28b3-442d-83f9-191e55b93c32.jpg)
 
 ## 本家との違い
 - 電流センサーを変更（ACS70331EOLCTR-2P5B3 -> [CC6920BSO-5A](https://datasheet.lcsc.com/lcsc/2108201830_Cross-chip-CC6920BSO-20A_C2880432.pdf)）
