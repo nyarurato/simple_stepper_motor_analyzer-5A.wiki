@@ -4,7 +4,7 @@
 
 ## 本家との違い
 - 電流センサーを変更（ACS70331EOLCTR-2P5B3 -> [CC6920BSO-5A](https://datasheet.lcsc.com/lcsc/2108201830_Cross-chip-CC6920BSO-20A_C2880432.pdf)）
-  - 理由：入手性、測定レンジ、コスト
+  - 理由：5A化、入手性、コスト、半導体不足
 - コネクタ変更
   - CNCxPRO v5のコネクタと共通化
 - 基板サイズ、部品レイアウト調整
