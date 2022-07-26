@@ -6,3 +6,8 @@ Welcome to the simple_stepper_motor_analyzer wiki!
 - コネクタ変更
   - CNCxPRO v5のコネクタと共通化
 - 基板サイズ、部品レイアウト調整
+
+
+## コスト
+製造にかかるコストの概略です。
+![image](https://user-images.githubusercontent.com/8384007/180904362-522c6dd9-cee0-49a6-8144-3574910d1c99.png)
