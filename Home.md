@@ -9,6 +9,9 @@
   - CNCxPRO v5のコネクタと共通化
 - 基板サイズ、部品レイアウト調整
 
+### ファームウェアのソースコード
+https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/tree/CC6920BSO
+
 ### 回路図
 ![image](https://user-images.githubusercontent.com/8384007/183834579-3f2af387-9526-45cb-8305-d246930e45aa.png)
 
