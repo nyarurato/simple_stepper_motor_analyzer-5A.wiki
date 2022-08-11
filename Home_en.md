@@ -2,7 +2,7 @@
 
 ![analyzer](https://user-images.githubusercontent.com/8384007/179680932-dae3d1af-28b3-442d-83f9-191e55b93c32.jpg)
 
-## 手に入れる
+## How to get it
 You can buy from here in Japan. 
 https://nyarurato.booth.pm/items/4025304
 Or contact me directly.
