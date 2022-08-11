@@ -1,5 +1,5 @@
 # ステッピングモーターアナライザー Simple Stepper Motor Analyzer
-
+[[English ver](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/Home_en)]
 ![analyzer](https://user-images.githubusercontent.com/8384007/179680932-dae3d1af-28b3-442d-83f9-191e55b93c32.jpg)
 
 ## 手に入れる
