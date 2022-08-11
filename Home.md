@@ -19,6 +19,10 @@ https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/tree/CC6920BSO
 ### 回路図
 ![image](https://user-images.githubusercontent.com/8384007/183834579-3f2af387-9526-45cb-8305-d246930e45aa.png)
 
+### 外形図
+![image](https://user-images.githubusercontent.com/8384007/184094936-43229f90-a89d-403e-aa41-0cc379eaae61.png)
+
+
 ### コスト
 製造にかかっているコストの概略です。
 液晶が結構高いんです。許してくれ
