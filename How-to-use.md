@@ -11,7 +11,8 @@ Connect the motor cable to one port and the stepping motor output cable from the
 Turn the screw on the green connector to fix the cable.
 ![PXL_20220810_102045192](https://user-images.githubusercontent.com/8384007/183881554-c5f75010-9274-46ea-a670-fa844d582822.jpg)
 
-Connect the connectors to the board as shown in the figure below. The input and output ports are not fixed, so you can connect a motor to either port.
+Connect the connectors to the board as shown in the figure below. <br>
+The input and output ports are not fixed, so you can connect a motor to either port.
 ![PXL_20220810_102217635](https://user-images.githubusercontent.com/8384007/183880327-f7453340-a086-4b1c-837f-d56a366c7155.jpg)
 
 ![PXL_20220810_104642769](https://user-images.githubusercontent.com/8384007/183883480-80ed7d5d-7193-487e-8159-7e19174d509f.jpg)
@@ -24,5 +25,6 @@ When power is supplied to the MicroUSB, you can check the screen of the analyzer
 ## Movie of motor drive
 [![analyzer_mov](http://img.youtube.com/vi/dTQMCF_6i5k/0.jpg)](https://www.youtube.com/watch?v=dTQMCF_6i5k)
 
-*RMS values are simplified calculations. It is not always the correct value.
+* RMS values are simplified calculations. It is not always the correct value. <br>
 
+** There are noises in the current waveform due to the performance of the sensor. **
