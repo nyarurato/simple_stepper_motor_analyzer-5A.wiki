@@ -1,7 +1,7 @@
 ## Function Description
 Check the official [github](https://github.com/zapta/simple_stepper_motor_analyzer/blob/main/README.md) for detailed analyzer functionality.
 
-### Connect to motor
+## Connect to motor
 Connect each phase of the stepping motor to the part of the board labeled A and B.<br>
 The board does not distinguish between inputs and outputs. You can input to any port on the board.
 ![PXL_20220810_023202409](https://user-images.githubusercontent.com/8384007/183798650-ed55244f-961b-42e2-8d15-e0e811f1afe2.jpg)
