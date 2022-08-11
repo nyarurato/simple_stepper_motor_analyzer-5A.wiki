@@ -4,6 +4,6 @@
 - [使い方](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E5%8B%95%E4%BD%9C%E3%81%AE%E6%A7%98%E5%AD%90)
 
 ### English
-Home
+- [Home](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/Home_en)
 Assemble Manual
 How to use
