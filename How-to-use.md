@@ -25,6 +25,5 @@ When power is supplied to the MicroUSB, you can check the screen of the analyzer
 ## Movie of motor drive
 [![analyzer_mov](http://img.youtube.com/vi/dTQMCF_6i5k/0.jpg)](https://www.youtube.com/watch?v=dTQMCF_6i5k)
 
-* RMS values are simplified calculations. It is not always the correct value. <br>
-
-** There are noises in the current waveform due to the performance of the sensor. **
+- RMS values are simplified calculations. It is not always the correct value. 
+- There are noises in the current waveform due to the performance of the sensor. 
