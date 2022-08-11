@@ -5,5 +5,5 @@
 
 ### English
 - [Home](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/Home_en)
-- [Assemble Manual]()
+- [Assembly Instructions]()
 - [How to use]()
