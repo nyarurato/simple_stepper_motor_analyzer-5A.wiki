@@ -24,6 +24,7 @@ https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/tree/CC6920BSO
 
 ### ケース
 
+![stepper_case ](https://user-images.githubusercontent.com/8384007/188586988-a0d2f903-9849-4f3f-9290-f6cfd1c82d17.gif)
 
 https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/blob/CC6920BSO/3d/case_top.stl
 https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/blob/CC6920BSO/3d/case_bottom.stl
