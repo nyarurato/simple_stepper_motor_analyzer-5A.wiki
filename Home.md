@@ -22,6 +22,11 @@ https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/tree/CC6920BSO
 ### 外形図
 ![image](https://user-images.githubusercontent.com/8384007/184094936-43229f90-a89d-403e-aa41-0cc379eaae61.png)
 
+### ケース
+
+
+https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/blob/CC6920BSO/3d/case_top.stl
+https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/blob/CC6920BSO/3d/case_bottom.stl
 
 ### コスト
 製造にかかっているコストの概略です。
