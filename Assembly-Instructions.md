@@ -69,6 +69,7 @@ Connect the RaspberryPi Pico to the PC while pressing the BOOTSEL button on the 
 ![PXL_20220810_021017466 MP](https://user-images.githubusercontent.com/8384007/183795789-dfc1827b-a333-40b5-971f-fd3cfa1337f8.jpg)
 
 Then a drive will be opened as shown in the image below, and you can copy and paste the uf2 file you have downloaded into it.
+For **MACOS**, it seems to work if you write the uf2 file after change it a short name such as F.UF2.
 ![スクリーンショット 2022-08-10 111052](https://user-images.githubusercontent.com/8384007/183796303-cd537eae-1908-45f0-8698-9ba319459672.png)
 
 When the writing is complete, the RaspberryPi Pico will automatically restart and display the analyzer.<br>
