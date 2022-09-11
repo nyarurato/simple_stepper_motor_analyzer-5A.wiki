@@ -7,6 +7,11 @@ You can buy from here in Japan.
 https://nyarurato.booth.pm/items/4025304
 Or contact me directly.
 
+## Manuals
+- [Assembly Instructions](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/Assembly-Instructions)
+- [How to use](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/How-to-use)
+- [FAQ](https://github.com/nyarurato/simple_stepper_motor_analyzer-5A/wiki/FAQ_en)
+
 ## Differences from the original
 - Change current sensor（ACS70331EOLCTR-2P5B3 -> [CC6920BSO-5A](https://datasheet.lcsc.com/lcsc/2108201830_Cross-chip-CC6920BSO-20A_C2880432.pdf)）
   - Reasons: 5A conversion, availability, cost, lack of semiconductors
